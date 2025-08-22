@@ -69,3 +69,5 @@ For local development and testing, deploy the contract using Clarinet:
 ```bash
 clarinet deploy --testnet
 ```
+
+<img width="1903" height="813" alt="image" src="https://github.com/user-attachments/assets/990f7ff1-af9a-402d-a924-0b80d1defd04" />
